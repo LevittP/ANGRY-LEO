@@ -1,0 +1,14 @@
+{
+  "triggers": [
+    {
+      "phrases": ["donut solos", "donutsolos", "donutwins", "donut wins"],
+      "stickers": [
+        "1532456403569213601"
+      ],
+      "replyToMessage": true,
+      "responseText": ""
+    }
+  ],
+  "cooldownSeconds": 3,
+  "caseSensitive": false
+}
